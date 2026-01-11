@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ad45e962-0687-4461-91fc-1cd6a94a00dc" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/Befonts-License.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-bulkyitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-bulkymonoitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-bulkywideitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-medianitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-medianmonoitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-medianwideitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-neutralitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-neutralmonoitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-neutralwideitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-slimitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-slimmonoitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysansitalictrial-slimwideitalic.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-bulky.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-bulkymono.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-bulkywide.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-median.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-medianmono.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-medianwide.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-neutral.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-neutralmono.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-neutralwide.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-slim.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-slimmono.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Fonts/polysans-font-family/polysanstrial-slimwide.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="36uIR2W4XCNJ9Lpc6AJj7nV8sK6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/aman/Coding/BCIT_SSD/Advanced_webdev/Assignment04_SSDP_2850&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-WS-252.28238.10" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ad45e962-0687-4461-91fc-1cd6a94a00dc" name="Changes" comment="" />
+      <created>1765850018165</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765850018165</updated>
+      <workItem from="1765850019144" duration="3895000" />
+      <workItem from="1766280560494" duration="1882000" />
+      <workItem from="1767631569955" duration="3888000" />
+      <workItem from="1767733539713" duration="886000" />
+      <workItem from="1767735677368" duration="4875000" />
+      <workItem from="1768067741070" duration="2385000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+</project>

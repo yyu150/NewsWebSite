@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Never Ending Frontend - News & Innovation</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<!-- Header with Navigation -->
+ <!-- ----------------Nav Bar Section Starts Here------------- -->
+  <header>
+        <nav class="top-nav">
+            <a class="nav-link" href="/"><img class="logo" src="/Assignment04_SSDP_2850/Assets/Images/Christmas-themed new.png" alt="website logo"></a>  
+            <div class="title"><h3 class="title-name">Student News</h3></div>
+            
+            <button class="searchBarBtn" id="searchBarBtn">🔍</button>
+
+            <div class="searchSection" id="searchSection">
+                <input class="search" type="search" id="searchBar" placeholder="Searh Content"/>
+                <button class="searchBtn" type="submit">Search</button>
+            </div>
+
+            <!----Hambuger Menu----> 
+            <button class="hamburger-menu" id="hamburger-button">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+              </button>
+
+        </nav>
+            <!-- Rolling News Under Nav Bar -->
+            <!-- <hr class="line-break"/> -->
+            <section>
+              <ul class="big-screen-nav-list">
+                <li class="nav-item"><a class="nav-link" href="/" alt="Today's news">Latest</a></li>
+                <li class="nav-item"><a class="nav-link" href="/" alt="Treding">Tech</a></li>
+                <li class="nav-item"><a class="nav-link" href="/" alt="">Business</a></li>                    
+                <li class="nav-item"><a class="nav-link" href="/" alt="">Entrepreneurship</a></li>
+              </ul>
+            </section>
+            <hr class="line-break"/>
+            <section class="section-part">
+              <div class="rolling-content">
+                <p class="rolling-text">Stay updated with the latest news, covering key events and developments from around the world!</p>
+              </div>
+            </section>
+    </header>
+
+<main class="page" id="main">
+
+    <!-- Hamburger Menu Opens content -->
+      <ul class="nav-list" id="nav-list">
+        <li class="nav-item"><a class="nav-link" href="/" alt="Today's news">Latest</a></li>
+        <li class="nav-item"><a class="nav-link" href="/" alt="Treding">Tech</a></li>
+        <li class="nav-item"><a class="nav-link" href="/" alt="">Business</a></li>                    
+        <li class="nav-item"><a class="nav-link" href="/" alt="">Entrepreneurship</a></li>
+        <li class="nav-item"><a class="nav-link" href="/" alt="">To be Edit</a></li>
+      </ul>
+
+    <!-- Ends -->
+    
+    <div class="corner-decor" aria-hidden="true"></div>
+
+    <!-- Hero Carousel Section -->
+    <section class="hero" aria-label="Featured stories carousel">
+        <!-- Main slide -->
+        <article class="slide" id="mainSlide" aria-live="polite">
+            <div class="slide__img" id="slideImg" role="img" aria-label="Featured story image"></div>
+            <div class="slide__veil" aria-hidden="true"></div>
+
+            <div class="slide__content">
+                <div class="badge-row">
+                    <span class="badge badge--red">Featured 🎄</span>
+                    <span class="badge badge--green" id="slideDate">Dec 11, 2025</span>
+                </div>
+
+                <h1 class="slide__title" id="slideTitle">How to Stand Out to C-Suite Recruiters</h1>
+                <p class="slide__desc" id="slideDesc">
+                    C-suite recruiters screen for clarity, measurable impact, and signals of trust. Here's how to make your profile and story instantly legible — and worth a call.
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn btn--gold" id="slideLink" href="#latest">Read More <span aria-hidden="true">→</span></a>
+                    <button class="btn btn--ghost" type="button" id="pauseBtn" aria-pressed="false" aria-label="Pause automatic slideshow">Pause</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Dots -->
+        <div class="dots" aria-label="Carousel pagination">
+            <button class="dot is-active" type="button" data-index="0" aria-label="Go to slide 1" aria-current="true"><span class="sr-only">Slide 1</span></button>
+            <button class="dot" type="button" data-index="1" aria-label="Go to slide 2"><span class="sr-only">Slide 2</span></button>
+            <button class="dot" type="button" data-index="2" aria-label="Go to slide 3"><span class="sr-only">Slide 3</span></button>
+        </div>
+    </section>
+
+    <!-- Latest Articles Section -->
+    <section class="latest" id="latest" aria-label="Latest articles">
+        <div class="latest-head">
+            <h2 class="section-title">
+                <span class="underline">Latest Stories</span>
+            </h2>
+        </div>
+
+        <div class="cards">
+            <article class="article-card">
+                <img class="card__img"
+                     src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=60"
+                     alt="Executive team meeting in modern office" />
+                <div class="card__body">
+                    <h3 class="card__title">How to Stand Out to C-Suite Recruiters</h3>
+                    <p class="card__meta">
+                        <span class="author">By Mark Thompson and Byron Loflin</span>
+                        <time datetime="2025-12-13">Dec 13, 2025</time>
+                        <span class="chip">Business</span>
+                    </p>
+                    <!-- Excerpt -->
+                    <p class="card__excerpt">C-suite recruiters screen for clarity, measurable impact, and signals of trust. Here's how to make your profile and story instantly legible — and worth a call.</p>
+                                      
+                    
+                    <!-- Body   -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                        Senior executives look for more than experience — they look for clarity, leadership
+                        presence, and strategic thinking. This article explores how professionals can stand
+                        out by aligning their experience with business outcomes, communicating impact clearly,
+                        and demonstrating long-term thinking.
+                        </p>
+                    </details>
+  
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img class="card__img"
+                     src="https://plus.unsplash.com/premium_photo-1731796930392-9dfbd19bfc78?w=1200&auto=format&fit=crop&q=80"
+                     alt="Fast food restaurant with burger promotion" />
+                <div class="card__body">
+                    <h3 class="card__title">Wendy's Marks National Bacon Day With 1¢ Burger Deal</h3>
+                    <p class="card__meta">
+                        <span class="author">By Amaris Encinas</span>
+                        <time datetime="2025-12-13">Dec 13, 2025</time>
+                        <span class="chip">Business</span>
+                    </p>
+                    
+                    
+                    <!-- Excerpt  -->
+                    <p class="card__excerpt">
+                        Wendy's celebrated National Bacon Day with a one-day promotion offering a Junior Bacon
+                        Cheeseburger for one cent through its mobile app.
+                    </p>
+                    
+                    <!-- Body  -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                            WASHINGTON — Wendy’s is marking National Bacon Day with a bargain for bacon lovers.
+
+                            The popular fast-food chain is offering its Junior Bacon Cheeseburger for just 1 cent on Tuesday, Dec. 30, exclusively through the Wendy’s app. 
+
+                            The promotion is available for one day only at participating restaurants.
+
+                            Wendy’s leaned into its long-running bacon-forward branding to promote the deal.
+                        </p>
+                    </details>
+  
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img class="card__img"
+                     src="https://plus.unsplash.com/premium_photo-1757316211168-97ac9a7dafd5?w=1200&auto=format&fit=crop&q=80"
+                     alt="Autonomous vehicle on city street" />
+                <div class="card__body">
+                    <h3 class="card__title">Chinese Robotaxis Could Launch UK Trials in 2026</h3>
+                    <p class="card__meta">
+                        <span class="author">By Liv McMahon</span>
+                        <time datetime="2025-12-13">Dec 13, 2025</time>
+                        <span class="chip">Technology</span>
+                    </p>
+                    <p class="card__excerpt">Chinese autonomous taxi technology may begin trials in the UK as early as 2026, with Uber and Lyft backing plans to test Baidu's Apollo Go vehicles in London.</p>
+                    
+                        
+                        
+                    
+                    <!-- Body -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                            Chinese robotaxis could be set to hit UK roads in 2026 as ride-sharing apps Uber and Lyft announce partnerships with Baidu to trial the tech.
+
+                            The two companies are hoping to obtain approval from regulators to test the autonomous vehicles in London.
+                            
+                            Baidu's Apollo Go driverless taxi service already operates in dozens of cities, mostly in China, and has accrued millions of rides without a human behind the wheel.
+                            
+                            Transport secretary Heidi Alexander said the news was "another vote of confidence in our plans for self-driving vehicles" - but many remain sceptical about their safety.
+                        </p>
+                    </details>
+  
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Tech Innovation Section -->
+    <section class="section">
+        <h2 class="section_title">Tech Innovation</h2>
+        <div class="articles-grid">
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Cloud infrastructure diagram">
+                <div class="article-content">
+                    <span class="category-badge">Technology</span>
+                    <div class="article-meta">
+                        <span class="author">By Alex Rodriguez</span>
+                        <time datetime="2025-12-18" class="date">Dec 18, 2025</time>
+                    </div>
+                    <h3 class="article-title">Microservices Architecture: When to Make the Jump</h3>
+                    <p class="article-excerpt">
+                        Moving from monolithic to microservices isn't just a technical decision—it's a business strategy. Learn when your startup is ready to scale its architecture and how to avoid common pitfalls that derail growth.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">Cloud</span>
+                        <span class="tag">Architecture</span>
+                        <span class="tag">Scalability</span>
+                    </div>
+                    <!-- Excerpt -->
+  
+                    <!-- Body  -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                            Microservices aren’t a default choice—they’re a strategic one. This shift makes sense when your product and team have grown beyond the limits of a monolith, requiring independent scaling, faster deployments, and clearer ownership. The jump is most effective when operational maturity, tooling, and team structure are ready to support the added complexity.
+                        </p>
+                    </details>
+  
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80" alt="API development workflow">
+                <div class="article-content">
+                    <span class="category-badge">Development</span>
+                    <div class="article-meta">
+                        <span class="author">By Rachel Kim</span>
+                        <time datetime="2025-12-17" class="date">Dec 17, 2025</time>
+                    </div>
+                    <h3 class="article-title">Building Developer-First APIs That Scale</h3>
+                    <p class="article-excerpt">
+                        Developer experience is the new competitive advantage. This guide covers API design patterns that major tech companies use to attract and retain enterprise customers while maintaining technical excellence.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">APIs</span>
+                        <span class="tag">Developer Tools</span>
+                        <span class="tag">Best Practices</span>
+                    </div>
+
+                    <!-- Body  -->
+                    <details class="card__body">
+                    <summary class="read-more-btn">
+                    Read More <span aria-hidden="true">→</span>
+                    </summary>
+                
+                    <p>
+                        Developer-first APIs prioritize clarity, consistency, and experience from day one. By investing in intuitive endpoints, strong documentation, and predictable versioning, teams can accelerate adoption while reducing long-term maintenance. Scalability follows naturally when APIs are designed with real developer workflows in mind.
+                    </p>
+                </details>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Business Strategy Section -->
+    <section class="section">
+        <h2 class="section_title">Business Strategy</h2>
+        <div class="articles-grid">
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Business growth chart">
+                <div class="article-content">
+                    <span class="category-badge">Strategy</span>
+                    <div class="article-meta">
+                        <span class="author">By David Chen</span>
+                        <time datetime="2025-12-16" class="date">Dec 16, 2025</time>
+                    </div>
+                    <h3 class="article-title">Finding Product-Market Fit in Competitive Markets</h3>
+                    <p class="article-excerpt">
+                        Product-market fit isn't a destination—it's a continuous process. Explore frameworks used by successful B2B SaaS companies to validate ideas, iterate rapidly, and capture market share before competitors.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">Product Management</span>
+                        <span class="tag">Market Strategy</span>
+                        <span class="tag">Growth</span>
+                    </div>
+                    <!-- Body  -->
+                    <details class="card__body">
+                    <summary class="read-more-btn">
+                    Read More <span aria-hidden="true">→</span>
+                    </summary>
+                
+                    <p>
+                        In crowded markets, product-market fit isn’t about being louder—it’s about being sharper. Teams that win focus on a clearly defined user pain, validate quickly, and iterate relentlessly based on real feedback. Differentiation comes from execution, not just ideas.
+                    </p>
+                </details>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Business model canvas">
+                <div class="article-content">
+                    <span class="category-badge">Business</span>
+                    <div class="article-meta">
+                        <span class="author">By Lisa Thompson</span>
+                        <time datetime="2025-12-15" class="date">Dec 15, 2025</time>
+                    </div>
+                    <h3 class="article-title">Subscription vs Usage-Based Pricing: The Data</h3>
+                    <p class="article-excerpt">
+                        Pricing strategy can make or break your startup. We analyzed 200+ SaaS companies to understand which pricing models drive the highest customer lifetime value and lowest churn in different market segments.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">Pricing</span>
+                        <span class="tag">Revenue</span>
+                        <span class="tag">SaaS</span>
+                    </div>
+                    <!-- Body  -->
+                    <details class="card__body">
+                    <summary class="read-more-btn">
+                    Read More <span aria-hidden="true">→</span>
+                    </summary>
+                
+                    <p>
+                        Pricing models shape customer behavior as much as revenue. Subscription pricing offers predictability and simplicity, while usage-based models align cost directly with value delivered. Data shows the strongest companies often blend both, balancing stable cash flow with scalable growth.
+                    </p>
+                </details>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Entrepreneurship Section -->
+    <section class="section">
+        <h2 class="section_title">Entrepreneurship</h2>
+        <div class="articles-grid">
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Venture capital meeting">
+                <div class="article-content">
+                    <span class="category-badge">Funding</span>
+                    <div class="article-meta">
+                        <span class="author">By Michael Torres</span>
+                        <time datetime="2025-12-14" class="date">Dec 14, 2025</time>
+                    </div>
+                    <h3 class="article-title">Pitch Deck Strategies That Close Series A Rounds</h3>
+                    <p class="article-excerpt">
+                        What VCs actually look for in early-stage startups has evolved. Learn how to craft a compelling narrative that demonstrates traction, addresses market risks, and positions your team as the inevitable winners.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">Fundraising</span>
+                        <span class="tag">Venture Capital</span>
+                        <span class="tag">Pitch Decks</span>
+                    </div>
+                    <!-- Body -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                            A strong Series A pitch tells a clear growth story backed by evidence. Investors want to see traction, a deep understanding of the market, and a credible plan to scale. The most effective decks are concise, data-driven, and focused on momentum rather than vision alone.
+                        </p>
+                    </details>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Startup team collaboration">
+                <div class="article-content">
+                    <span class="category-badge">Leadership</span>
+                    <div class="article-meta">
+                        <span class="author">By Emma Sullivan</span>
+                        <time datetime="2025-12-13" class="date">Dec 13, 2025</time>
+                    </div>
+                    <h3 class="article-title">Building Remote-First Engineering Teams</h3>
+                    <p class="article-excerpt">
+                        Remote work is now the default for top tech talent. This playbook covers hiring strategies, communication frameworks, and culture-building tactics that help distributed teams ship faster and stay aligned.
+                    </p>
+                    <div class="article-tags">
+                        <span class="tag">Remote Work</span>
+                        <span class="tag">Hiring</span>
+                        <span class="tag">Team Culture</span>
+                    </div>
+                    <!-- Body  -->
+                    <details class="card__body">
+                        <summary class="read-more-btn">
+                        Read More <span aria-hidden="true">→</span>
+                        </summary>
+                    
+                        <p>
+                            Remote-first teams thrive when communication, trust, and documentation are intentional. Success depends on clear processes, strong async habits, and leadership that values outcomes over hours. When done right, remote-first unlocks global talent and long-term team resilience.
+                        </p>
+                    </details>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer" role="contentinfo" id="about">
+    <div class="footer-inner">
+        <div class="footer-cols">
+            <section class="footer-col" aria-label="Explore">
+                <h3 class="footer-title">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="#">The Latest</a></li>
+                    <li><a href="#">All Topics</a></li>
+                    <li><a href="#">Reading Lists</a></li>
+                    <li><a href="#">Newsletters</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-col" aria-label="Categories">
+                <h3 class="footer-title">Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Innovation</a></li>
+                    <li><a href="#">Leadership</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-col" aria-label="About">
+                <h3 class="footer-title">About Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Advertise</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-col" aria-label="Account">
+                <h3 class="footer-title">My Account</h3>
+                <ul class="footer-links">
+                    <li><a href="#">My Library</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-col" aria-label="Social">
+                <h3 class="footer-title">Follow Us</h3>
+                <ul class="footer-links">
+                    <li><a href="#" aria-label="Facebook">Facebook</a></li>
+                    <li><a href="#" aria-label="Twitter">Twitter</a></li>
+                    <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                    <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <small>© <span id="year"></span> Never Ending Frontend. All rights reserved.</small>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
